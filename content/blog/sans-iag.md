@@ -1,6 +1,6 @@
 +++
 date = '2026-11-25T17:14:01+01:00'
-draft = true
+draft = false
 title = 'Sans IAg'
 description = 'Jamais, je n’ai utilisé, n’utilise et n’utiliserai d’IA générative, ni pour la création du contenu, ni pour la conception ou le développement de ce site web, ni pour la publication de ce dernier.'
 disqus = false
