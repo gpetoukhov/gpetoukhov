@@ -1,0 +1,27 @@
+blockquote {
+    margin-left: 0;
+    font-style: normal;
+    font-size: 1rem;
+    font-family: Georgia,bitstream charter,serif;
+    border-left: 3px solid;
+    border-color: #a00;
+    padding-left: 1rem;
+}
+
+blockquote cite {
+    font-size: 70%;
+    opacity: .8;
+}
+
+blockquote em {
+    font-weight: 400;
+}
+
+ul {
+    padding-left: 1rem;
+    list-style: disc outside;
+}
+
+li::marker {
+  color: #a00;
+}

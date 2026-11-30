@@ -17,7 +17,7 @@ Attention : il n’est pas d’usage d’inclure une photo, la législation brit
 * **Diplôme d'État d'Architecte**  
   2026, *École Nationale Supérieure d'Architecture de Versailles*  
 * **Pesmes - Séminaire d'architecture 11**  
-  2026, *Association Avenir Radieux*  
+  2026, *Association Avenir Radieux à Pesmes*  
 * **Diplôme d'Études En Architecture**  
   2023, *École Nationale Supérieure d'Architecture de Versailles*     
 * **BAC S Spécialité "Mathématiques"**  
@@ -34,7 +34,7 @@ Attention : il n’est pas d’usage d’inclure une photo, la législation brit
 * **Monitorat communication 'Mallette pédagogique'**  
   juin 2023 - juillet 2023, *École Nationale Supérieure d'Architecture de Versailles (5 Avenue de Sceaux 78000 Versailles)*
 * **Stagiaire - Assistant de projet**  
-  juillet 2022 - août 2022, *Patrick Woodcock Architecte DPLG (1 Rue Traversière 71540 Lucena-l'Évêque)*
+  juillet 2022 - août 2022, *Patrick Woodcock Architecte DPLG (1 Rue Traversière 71540 Lucenay-l'Évêque)*
 * **Stagiaire - Ouvrier**  
 juillet 2021 - août 2021, *Bâti Aux Normes (12 Bis Rue Coquelicots 91440 Bures-sur-Yvette)*
 <!--Centres d’intérêt / Interests-->

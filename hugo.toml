@@ -34,10 +34,10 @@ summaryLength = 20
 
 [params]
     # Blog subtitle which appears below blog title. Supports markdown.
-    subtitle = "Mon Web log"
+    subtitle = "Internet User"
 
     # Content types which are included in home page recent posts list.
-    mainSections = ["portfolio"]
+    mainSections = ["blog"]
 
     # Content types which are excludes Disqus comments.
     disableDisqusTypes = ["page"]
@@ -75,14 +75,19 @@ summaryLength = 20
     weight = 1
 
 [[menu.main]]
+    name = "Blog"
+    url = "/"
+    weight = 2
+
+[[menu.main]]
     name = "Portfolio"
     url = "/portfolio"
-    weight = 2
+    weight = 3
 
 [[menu.main]]
     name = "C. V."
     url = "/cv"
-    weight = 3
+    weight = 4
 
 # [[menu.main]]
    # name = "Tags"
@@ -91,15 +96,25 @@ summaryLength = 20
 
 # Social media links which shows up on site header.
 # Uses feather icons for icons. You can [search icon names from here](https://feathericons.com/).
-# [[params.social]]
-   # name = "Github"
-   # icon = "github"
-   # url = "https://github.com/vividvilla/ezhil"
+[[params.social]]
+   name = "Github"
+   icon = "github"
+   url = "https://github.com/gpetoukhov"
 
 # [[params.social]]
    # name = "RSS"
    # icon = "rss"
    # url = "index.xml"
+
+[[params.social]]
+    name = "Discogs"
+    icon = "disc"
+    url = "https://www.discogs.com/fr/user/g.petoukhov"
+
+[[params.social]]
+    name = "AeroPrecipe."
+    icon = "coffee"
+    url = "https://aeroprecipe.com/member/gueorgui-petoukhov"
 
 # Enable tags.
 # [taxonomies]

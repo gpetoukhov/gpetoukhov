@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Blog on G. P.</title>
+		<link>http://localhost:1313/gpetoukhov/blog/</link>
+		<description>Recent content in Blog on G. P.</description>
+		<generator>Hugo</generator>
+		<language>fr-fr</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 25 Nov 2026 17:14:01 +0100</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/gpetoukhov/blog/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Sans IAg</title>
+				<link>http://localhost:1313/gpetoukhov/blog/sans-iag/</link>
+				<pubDate>Wed, 25 Nov 2026 17:14:01 +0100</pubDate>
+				<guid>http://localhost:1313/gpetoukhov/blog/sans-iag/</guid>
+				<description>&lt;p&gt;Jamais je n’ai utilisé, n’utilise et n’utiliserai d’IA générative, ni pour la création de contenu, ni pour la conception, le développement ou la publication de ce site web.&lt;/p&gt;&#xA;&lt;p&gt;Pour la rédaction de ce billet, j’utilise Notes sur MacBook Pro M5 sous macOS 27.0 avec Siri et Apple Intelligence complètement désactivés.&lt;br&gt;&#xA;Pour la relecture, je demande à une personne de confiance.&lt;br&gt;&#xA;Pour la conception et le développement de ce site, je me suis basé sur &lt;a href=&#34;https://github.com/vividvilla/ezhil&#34;&gt;Ezhil theme&lt;/a&gt; conçu et développé par &lt;a href=&#34;https://vivekr.dev&#34;&gt; V.R.&lt;/a&gt; ainsi qu&amp;rsquo;un peu de documentation sur CSS et HTML sur &lt;a href=&#34;https://developer.mozilla.org&#34;&gt;Mozilla Developer Network (MDN)&lt;/a&gt; .&lt;br&gt;&#xA;Pour plus d’ergonomie, les parties conception, développement et publication sont gérées dans un Environnement de Développement « Intégré » &lt;a href=&#34;https://zed.dev&#34;&gt;Zed&lt;/a&gt; en désactivant toutes les fonctionnalités basées sur IA.&lt;br&gt;&#xA;Pour la publication, j’utilise &lt;a href=&#34;https://gohugo.io&#34;&gt;Hugo&lt;/a&gt; en consultant la documentation &lt;a href=&#34;https://gohugo.io/documentation/&#34;&gt;ici&lt;/a&gt; .&lt;br&gt;&#xA;Pour l’hébergement, j’utilise, en suivant la documentation fournie, &lt;a href=&#34;https://docs.github.com/fr/pages&#34;&gt;GitHub Pages&lt;/a&gt; .&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
