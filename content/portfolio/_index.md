@@ -4,4 +4,5 @@ draft = true
 title = 'Portfolio'
 description =''
 disqus = false
+type = 'gallery'
 +++
