@@ -5,3 +5,4 @@ title = 'Portfolio'
 description =''
 disqus = false
 +++
+[Version PDF](GP-CV-261114.pdf)

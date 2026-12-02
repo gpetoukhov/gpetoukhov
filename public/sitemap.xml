@@ -2,8 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/gpetoukhov/portfolio/dessin-in-situ/</loc>
+    <lastmod>2026-12-02T01:10:28+01:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/gpetoukhov/</loc>
-    <lastmod>2026-11-30T12:35:37+01:00</lastmod>
+    <lastmod>2026-12-02T01:10:28+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/gpetoukhov/portfolio/</loc>
     <lastmod>2026-11-30T12:35:37+01:00</lastmod>
