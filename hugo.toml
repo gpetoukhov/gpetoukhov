@@ -1,6 +1,6 @@
 baseURL = 'https://gpetoukhov.github.io/gpetoukhov/'
 locale = 'fr-fr'
-title = 'G. P.'
+title = 'Gueorgui Petoukhov'
 theme = 'ezhil'
 
 pluralizelisttitles = 'false'
@@ -34,7 +34,7 @@ summaryLength = 20
 
 [params]
     # Blog subtitle which appears below blog title. Supports markdown.
-    subtitle = "Internet User"
+    subtitle = "Architecte D. E."
 
     # Content types which are included in home page recent posts list.
     mainSections = ["blog"]
@@ -96,25 +96,25 @@ summaryLength = 20
 
 # Social media links which shows up on site header.
 # Uses feather icons for icons. You can [search icon names from here](https://feathericons.com/).
-[[params.social]]
-   name = "Github"
-   icon = "github"
-   url = "https://github.com/gpetoukhov"
+# [[params.social]]
+  # name = "Github"
+  # icon = "github"
+  # url = "https://github.com/gpetoukhov"
 
 # [[params.social]]
    # name = "RSS"
    # icon = "rss"
    # url = "index.xml"
 
-[[params.social]]
-    name = "Discogs"
-    icon = "disc"
-    url = "https://www.discogs.com/fr/user/g.petoukhov"
+# [[params.social]]
+   # name = "Discogs"
+   # icon = "disc"
+   # url = "https://www.discogs.com/fr/user/g.petoukhov"
 
-[[params.social]]
-    name = "AeroPrecipe."
-    icon = "coffee"
-    url = "https://aeroprecipe.com/member/gueorgui-petoukhov"
+# [[params.social]]
+   # name = "AeroPrecipe."
+   # icon = "coffee"
+   # url = "https://aeroprecipe.com/member/gueorgui-petoukhov"
 
 # Enable tags.
 # [taxonomies]

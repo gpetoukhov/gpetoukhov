@@ -2,13 +2,14 @@
 date = '2026-10-26T21:03:39+01:00'
 draft = false
 type = 'page'
-title = 'Gueorgui Petoukhov'
+title = 'C. V.'
 
 +++
 
 [Version PDF](GP-CV-261114.pdf)
-<!-- Présentation -->
-Jeune diplômé de [l'École Nationale Supérieure d'Architecture de Versailles (ÉNSA-V)](https://www.versailles.archi.fr/fr) suite au Master en Alternance au sein de l'agence [CAB (Calori Azimi Botineau) Architectes](https://www.cabarchitectes.com)
+<!-- Présentation 
+Jeune diplômé de [l'École Nationale Supérieure d'Architecture de Versailles (ÉNSA-V)](https://www.versailles.archi.fr/fr) suite au Master en Alternance au sein de l'agence [CAB (Calori Azimi Botineau) Architectes](https://www.cabarchitectes.com)-->
+> Jeune diplômé de [l'École Nationale Supérieure d'Architecture de Versailles (ÉNSA-V)](https://www.versailles.archi.fr/fr) avec 3 ans d'expérience au sein de l'agence [CAB (Calori Azimi Botineau) Architectes](https://www.cabarchitectes.com)
 <!-- Comme en français, cette partie se situe dans l’en-tête. Elle inclut :
 - votre prénom et nom,
 - vos coordonnées (adresse, téléphone, e-mail),

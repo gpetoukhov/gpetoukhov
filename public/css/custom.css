@@ -37,3 +37,14 @@ li::marker {
         minmax(calc(var(--page-width) / 4), 1fr)
     );
 }
+
+.header .site-description {
+    margin-top: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header nav {
+    margin-top: 1rem;
+    border-top: 1px solid #f4f4f4;
+}

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Blog on G. P.</title>
+		<title>Blog on Gueorgui Petoukhov</title>
 		<link>http://localhost:1313/gpetoukhov/blog/</link>
-		<description>Recent content in Blog on G. P.</description>
+		<description>Recent content in Blog on Gueorgui Petoukhov</description>
 		<generator>Hugo</generator>
 		<language>fr-fr</language>
 		
