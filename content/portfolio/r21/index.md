@@ -1,6 +1,6 @@
 +++
 date = '2026-12-17T13:06:29+01:00'
-draft = true
+draft = false
 title = 'Géométrie du visage'
 description = ''
 type = 'gallery'
