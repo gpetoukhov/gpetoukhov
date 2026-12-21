@@ -48,3 +48,29 @@ li::marker {
     margin-top: 1rem;
     border-top: 1px solid #f4f4f4;
 }
+
+.gallery-info {
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  gap: 1rem;
+  margin-left: 5px;
+
+}
+
+ .gallery-info .item {
+    font-size: 0.725rem;
+    color: #999;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: raleway,sans-serif;
+    line-height: 1.2;
+    color: #333;
+    font-weight: 200;
+    margin-top: 1em;
+    margin-bottom: 0em;
+}
+
+p {
+    margin-top: 0.5em;
+}
