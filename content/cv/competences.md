@@ -4,8 +4,8 @@ title = 'Compétences'
 disqus = false
 +++
 <!--Compétences / Skills-->
-**CAO:** Rhinoceros 3D, AutoCAD  
-**SIG:** QGIS  
-**Création graphique:** Photoshop, Lightroom, InDesign  
-**Langues:** Français ( courant ), Russe ( natale ), Anglais ( B2 )  
-**Permis de conduire:** Catégorie B ( depuis 2021 )
+**CAO&nbsp;:** Rhinoceros 3D, AutoCAD  
+**SIG&nbsp;:** QGIS  
+**Création graphique&nbsp;:** Photoshop, Lightroom, InDesign  
+**Langues&nbsp;:** Français&nbsp;(&nbsp;courant&nbsp;), Russe&nbsp;(&nbsp;natale&nbsp;), Anglais&nbsp;(&nbsp;B2&nbsp;)  
+**Permis de conduire&nbsp;:** Catégorie B (&nbsp;depuis 2021&nbsp;)

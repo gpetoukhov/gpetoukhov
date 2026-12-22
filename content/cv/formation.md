@@ -4,9 +4,9 @@ title = 'Formation'
 disqus = false
 +++
 <!--Formation / Education-->
-**Diplôme d'État d'Architecte** (DEA) -- ÉNSA-V  
-Versailles (78), 2026  
-**Diplôme d’Études En Architecture** (DEEA) -- ÉNSA-V  
-Versailles (78), 2023  
-**BAC S** (Spécialité “Mathématiques”) -- Lycée de la Vallée de Chevreuse  
-Gif-sur-Yvette ( 91 ), 2020
+**Diplôme d'État d'Architecte** (&nbsp;DEA&nbsp;)  
+&ndash; ÉNSA&#x2011;V, Versailles (&nbsp;78&nbsp;), 2026    
+**Diplôme d’Études En Architecture** (&nbsp;DEEA&nbsp;)  
+&ndash; ÉNSA&#x2011;V, Versailles (&nbsp;78&nbsp;), 2023  
+**BAC&nbsp;S** (&nbsp;Spécialité “Mathématiques”&nbsp;)  
+&ndash; Lycée de la Vallée de Chevreuse, Gif&#x2011;sur&#x2011;Yvette (&nbsp;91&nbsp;), 2020
