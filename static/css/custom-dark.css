@@ -1,3 +1,106 @@
+body {
+	color: white;
+	background-color: black;
+}
+
+::-moz-selection {
+    background: #666;
+    text-shadow: none
+}
+
+::selection {
+    background: #666;
+    text-shadow: none
+}
+
+hr {
+    border-color: #333;
+}
+
 blockquote {
-	border-color: #a00;
+	border-color: #0091FF;
+}
+
+h1,h2,h3,h4,h5,h6 {
+	color: white;
+}
+
+a,a:hover {
+	color:#0091FF;
+	text-decoration: none;
+}
+
+.site-description a,
+.site-description a:hover {
+	color: white;
+	text-decoration: underline;
+}
+
+a:hover {
+	opacity: 0.8;
+}
+
+.post-tags .tags a {
+    border: 1px solid white;
+	color: white;
+}
+
+.site-title a {
+	color: white;
+	text-decoration: none !important;
+}
+
+.theme-switch button {
+	color: #0091FF;
+}
+
+.header nav,
+.footer {
+	border-color: #2C2C2E;
+}
+
+.highlight {
+	background-color: black;
+}
+
+table th {
+	background-color: black;
+}
+
+table th, table td {
+    padding: 0px 0px;
+    border: none;
+}
+
+code {
+    background-color: #2a2a2a;
+}
+
+pre code {
+    background-color: transparent;
+}
+
+.gallery-info .item {
+   color:white;
+}
+
+.recent-posts .posts .post .meta,
+.post .post-header .meta,
+.list .posts .post .meta {
+   font-size: 0.725rem;
+   color: white;
+   margin-bottom: 0em;
+}
+
+.section .section-header {
+    font-size: calc(var(--font-size)*1);
+    font-weight: bold;
+    text-transform: none;
+    color:#8E8E93;
+    margin-bottom: var(--font-size);
+    letter-spacing: normal;
+}
+
+hr {
+    border-color: black;
 }

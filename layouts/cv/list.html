@@ -1,0 +1,21 @@
+{{ define "wrapper-class" }}list{{ end }}
+{{ define "main" }}
+<div class="post-header">
+	<h1 class="title">{{ .Title }}</h1>
+	<div class="meta"> <a href="https://gpetoukhov.github.io/gpetoukhov/cv/GP-CV-261114.pdf">Version PDF</a></div>
+</div>
+
+<blockquote>
+    Jeune diplômé de <a href ="https://www.versailles.archi.fr/fr">l'École Nationale Supérieure d'Architecture de Versailles (ÉNSA-V)</a> avec 3 ans d'expérience au sein de l'agence <a href="https://www.cabarchitectes.com" >(Calori&nbsp;Azimi&nbsp;Botineau) Architectes</a>.
+</blockquote>
+
+<div class="cv">
+    {{ with .Site.GetPage "/cv" }}
+        {{ range (sort .Pages "Date" "desc" (where .Pages ".Params.private" "!=" true))}}
+            <h2>{{ .Title }}</h2>
+            {{.Content}}
+        {{ end }}
+    {{ end }}
+</div>
+
+{{ end }}

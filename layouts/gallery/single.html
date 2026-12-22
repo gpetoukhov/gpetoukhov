@@ -5,7 +5,7 @@
 	<!-- Crédits -->
 	<div class="meta">
 		{{ if and (isset .Params "credits") .Params.credits}}
-            <p> Réalisé avec <!--&#58;--> {{ .Params.credits}}</p>
+            <p> <b>Réalisé avec</b> <!--&#58;--> {{ .Params.credits}}</p>
 		{{ end }}
 	</div>
 	<!--Infos en + -->
@@ -13,35 +13,35 @@
         <!-- Niveau -->
         <div class = "item">
             {{ if and (isset .Params "niveau") .Params.niveau}}
-                <p> Niveau <br />
+                <p> <b>Niveau</b> <br />
                 {{ .Params.niveau}}</p>
             {{ end }}
         </div>
         <!-- Semestre -->
         <div class = "item">
             {{ if and (isset .Params "semestre") .Params.semestre}}
-                <p> Semestre <br />
+                <p> <b>Semestre</b> <br />
                 {{ .Params.semestre}}</p>
             {{ end }}
         </div>
         <!-- Année -->
         <div class = "item">
             {{ if and (isset .Params "annee") .Params.annee}}
-                <p> Année <br />
+                <p> <b>Année</b> <br />
                 {{ .Params.annee}}</p>
             {{ end }}
         </div>
         <!-- Index -->
         <div class = "item">
             {{ if and (isset .Params "index") .Params.index}}
-                <p> Index <br />
+                <p> <b>Index</b> <br />
                 {{ .Params.index}}</p>
             {{ end }}
         </div>
         <!-- Enseignant.e -->
             <div class = "item">
                 {{ if and (isset .Params "enseignant") .Params.enseignant}}
-                    <p> Enseignant <br />
+                    <p> <b>Enseignant</b> <br />
                     {{ .Params.enseignant}}</p>
                 {{ end }}
             </div>
