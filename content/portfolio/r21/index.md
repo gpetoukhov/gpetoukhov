@@ -16,5 +16,5 @@ enseignant = "Clément Duroselle"
 
 ![Grasshopper](gh-png.webp)
 ![Photo](r21-photo.webp)
-![Présentation](r21-presentation_1.webp)
-![Présentation](r21-presentation_2.webp)
+![Présentation](r21-presentation-1.webp)
+![Présentation](r21-presentation-2.webp)
