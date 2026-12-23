@@ -11,7 +11,7 @@ disqus = false
 **Tuteur** (&nbsp;Projet 3ème année 1er semestre&nbsp;)  
 &ndash; ÉNSA-V, Versailles (&nbsp;78&nbsp;), sept.&nbsp;&#x2011;&nbsp;déc.&nbsp;2025  
 **Employé de Libre-Service** (&nbsp;ELS&nbsp;)  
-&ndash; Intermarché, Gif-sur-Yvette (&nbsp;91&nbsp;), sept. 2021&nbsp;&#x2011;&nbsp;sept. 2023  
+&ndash; Intermarché, Gif-sur-Yvette (&nbsp;91&nbsp;), sept.&nbsp;2021&nbsp;&#x2011;&nbsp;sept.&nbsp;2023  
 **Moniteur** (&nbsp;communication ‘Mallette pédagogique’&nbsp;)  
 &ndash; ÉNSA-V, Versailles (&nbsp;78&nbsp;), juin&nbsp;&#x2011;&nbsp;juil.&nbsp;2023  
 **Assistant de projet** (&nbsp;stagiaire&nbsp;)  

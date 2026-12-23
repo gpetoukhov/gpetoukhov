@@ -1,15 +1,18 @@
 {{ define "wrapper-class" }}post{{ end }}
 {{ define "main" }}
 <div class="post-header">
-	<h1 class="title">{{ .Title }}</h1>
+	<h1>{{ .Title }}</h1>
 	<!-- Crédits -->
 	<div class="meta">
 		{{ if and (isset .Params "credits") .Params.credits}}
-            <p> <b>Réalisé avec</b> <!--&#58;--> {{ .Params.credits}}</p>
+            <p>
+                <b>Réalisé avec</b> <!--&#58;-->
+                {{ .Params.credits}}
+            </p>
 		{{ end }}
 	</div>
 	<!--Infos en + -->
-	<div class="gallery-info">
+	<div class="portfolio-info">
         <!-- Niveau -->
         <div class = "item">
             {{ if and (isset .Params "niveau") .Params.niveau}}
@@ -55,10 +58,10 @@
     {{ $image := .Page.Resources.GetMatch .Params.image }}
     {{ with $image }}
         {{ $thumb := .Resize "1000x" }}
-        {{ printf `<img src="%s" alt="%s" class="img-responsive gallery-image">` $thumb.RelPermalink .Title | safeHTML }}
+        {{ printf `<img src="%s" alt="%s">` $thumb.RelPermalink .Title | safeHTML }}
     {{end}}
 {{ end }}
-<div class="markdown">
+<div>
 	{{ .Content }}
 </div>
 {{ end }}

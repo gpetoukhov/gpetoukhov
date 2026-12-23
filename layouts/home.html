@@ -1,13 +1,13 @@
 {{ define "main" }}
 {{ with .Content }}{{ . }}{{ end }}
-
-<!-- Copy of ezhil/lyaouts/home.html -->
-
+<div class="post-header">
+    <h1>Publications récentes</h1>
+</div>
 <div class="recent-posts section">
-	<h2 class="section-header">
-		<!--Recent posts-->
+	<!--<h2 class="section-header">
+		Recent posts
 		Publications récentes
-	</h2>
+		</h2>-->
 	<div class="posts">
 		{{ $pages := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
 		{{ $paginator := .Paginate (where $pages "Params.hidden" "ne" true) }}
