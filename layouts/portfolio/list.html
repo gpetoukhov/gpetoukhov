@@ -4,6 +4,12 @@
     <h1>
         {{ .Title }}
     </h1>
+    <div class="meta">
+	    <p>
+			<b>Version</b>
+			<a href="https://gpetoukhov.github.io/gpetoukhov/portfolio/GP-CV.pdf"> PDF</a>
+		</p>
+	</div>
 </div>
 <div class="portfolio-grid">
     {{ range sort .Pages "Date" "desc" }}
