@@ -2,8 +2,25 @@
     :root {
         --fi: 1.618;
         --font-size: 1em;
-        --line-height: calc(var(--font-size)*var(--fi));
+        --line-height: calc(var(--font-size)*1.2);
         --margin: var(--font-size);
+    }
+    /* Couleurs */
+    @media (prefers-color-scheme: dark) {
+        :root {
+            --background-color: black;
+            --font-color: white;
+            --secondary-color: #0088FF;
+            --tertiary-color: #2C2C2E;
+        }
+    }
+    @media (prefers-color-scheme: light) {
+        :root {
+            --background-color: white;
+            --font-color: black;
+            --secondary-color:#0088FF;
+            --tertiary-color:#E5E5EA;
+        }
     }
 /* Variables */
 
@@ -22,7 +39,8 @@
         font-size: var(--font-size);
         line-height: var(--line-height);
         font-weight: normal;
-        color: black;
+        color: var(--font-color);
+        background-color: var(--background-color);
     }
 /* Corps */
 
@@ -38,11 +56,19 @@
         line-height: var(--line-height);
         font-family: Georgia, 'Times New Roman', Times, serif;
         border-left: 0.2em solid;
-        border-color: #0088FF;
+        border-color: var(--secondary-color);
         padding-left: 1em;
     }
+
+    .site-title a {
+	color: var(--font-color);
+	text-decoration: none;
+    }
+
     .header h1,
     .header h2 {
+        color: var(--font-color);
+        opacity: 1;
         margin: 0;
         padding: 0;
     }
@@ -57,7 +83,7 @@
     h2 {
         font-family: Helvetica, Arial, sans-serif;
         line-height: var(--line-height);
-        color: black;
+        color: var(--font-color);
         font-weight: bold;
         margin-top: var(--margin);
         margin-bottom: 0em;
@@ -74,7 +100,7 @@
 /* Styles de textes */
     a,
     a:hover {
-        color :#0088FF;
+        color :var(--secondary-color);
     }
     a:hover {
         text-decoration: underline;
@@ -93,7 +119,7 @@
         list-style: disc outside;
     }
     li::marker {
-      color: #0088FF
+      color: var(--secondary-color);
     }
     ul.flat {
         margin: 0;
@@ -154,10 +180,10 @@
 }
     hr {
         display: block;
-        height: 0px;
+        height: calc(var(--line-height)*0.5);
         border: 0;
-        border-top: 0px solid white;
-        margin: var(--margin) 0;
+        border-top: 0px solid var(--background-color);
+        margin: 0;
         padding: 0;
     }
 /* Divers */
@@ -176,7 +202,7 @@
         }
         .header nav {
             margin-top: calc(var(--margin)*0.5);
-            border-top: 1px solid #E5E5EA;
+            border-top: 1px solid var(--tertiary-color);
         }
         .header nav ul.flat li {
             display: inline-block;
@@ -200,7 +226,8 @@
             .cv {
                 display: grid;
                 grid-template-columns: 1fr 3fr;
-                gap: 1em;
+                column-gap: 1em;
+                row-gap: calc(var(--line-height)*0.25);
             }
             .cv h2 {
             margin-top: 0;
@@ -223,7 +250,7 @@
             .portfolio-info .item {
                 font-size: calc(var(--font-size)*0.75);
                 line-height: calc(var(--line-height)*0.75);
-                color:black;
+                color:var(--font-color);
             }
         /* Portfolio & Blog */
             .post .post-header,
@@ -236,7 +263,7 @@
             .meta {
                 font-size: calc(var(--font-size)*0.75);
                 line-height: calc(var(--line-height)*0.75);
-                color: black;
+                color:var(--font-color);
                 margin-bottom: 0em;
                 padding-left: 0em;
                 margin-top: 0em;
@@ -248,11 +275,11 @@
             gap: 1em;
             text-align: right;
             font-size: 0.75em;
-            color: black;
-            border-top: 1px solid #E5E5EA;
-            padding-top: var(--margin);
+            color: var(--font-color);
+            border-top: 1px solid var(--tertiary-color);
+            padding-top: calc(var(--margin)*0.75);
+            margin-top: calc(var(--margin)*3);
             padding-bottom: calc(var(--margin)*3);
-            margin-top: var(--margin);
             flex-shrink: 0;
         }
 /* Classes */
@@ -297,3 +324,4 @@
             display: block;
         }
     }
+/* Conception réactive */

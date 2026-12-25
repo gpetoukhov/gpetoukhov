@@ -6,12 +6,14 @@ description = 'Jamais, je n’ai utilisé, n’utilise et n’utiliserai d’IA 
 disqus = false
 +++  
 
-## « Pourquoi ?  -- Parce que ! »
+## Pourquoi ?
 
+&ndash; Parce que&thinsp;!  
 Pour plus d’arguments merci de consulter le manifeste suivant :
 
 > Ecopol, Atelier. « Face à l’IA générative, l’objection de conscience ». Billet. *ATelier d’ÉCOlogie POLitique,* 23 avril 2022, https://doi.org/10.58079/1591s.
 
+***
 Ce choix me permet de :
 - mettre à l’écrit **mes pensées** avec **mes mots** ; 
 - illustrer **mes idées** avec **mes dessins** ;

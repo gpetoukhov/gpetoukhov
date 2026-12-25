@@ -26,7 +26,10 @@
 	{{- with .Site.Params.customCSS }}
 	<link rel="stylesheet" type="text/css" href="{{ . | relURL }}" />
 	{{- end }}
-	{{- $mode := .Site.Params.mode | default "light" }}
+
+
+	<!-- Ezhil theme light dark theme -->
+	<!-- {{- $mode := .Site.Params.mode | default "light" }}
 	{{- $switcher := not .Site.Params.disableThemeSwitcher }}
 	{{- if or (in (slice "auto" "dark") $mode) $switcher }}
 	{{- $darkMedia := cond (eq $mode "auto") "(prefers-color-scheme: dark)" (cond (eq $mode "dark") "screen" "not all") }}
@@ -34,8 +37,9 @@
 	{{- with .Site.Params.customDarkCSS }}
 	<link rel="stylesheet" type="text/css" href="{{ . | relURL }}" media="{{ $darkMedia }}" data-ezhil-dark />
 	{{- end }}
-	{{- end }}
-	{{- if $switcher }}
+	{{- end }} -->
+
+	<!-- {{- if $switcher }}
 	<script>
 	// Resolve the theme before first paint so there is no flash of the wrong one.
 	(function () {
@@ -67,7 +71,7 @@
 		});
 	})();
 	</script>
-	{{- end }}
+	{{- end }}-->
 
 	{{ if or .Site.Params.social $switcher -}}
 	{{ if .Site.Params.featherIconsCDN -}}
