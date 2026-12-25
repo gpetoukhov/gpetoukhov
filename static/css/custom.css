@@ -260,13 +260,14 @@
         /* Meta */
             .recent-posts .posts .post .meta,
             .post .post-header .meta,
+            .list .posts .post .meta,
             .meta {
                 font-size: calc(var(--font-size)*0.75);
                 line-height: calc(var(--line-height)*0.75);
                 color:var(--font-color);
-                margin-bottom: 0em;
+                margin-top: calc(var(--margin)*0.5);
+                margin-bottom: var(--margin);
                 padding-left: 0em;
-                margin-top: 0em;
             }
     /* Pied de page */
         .footer {
