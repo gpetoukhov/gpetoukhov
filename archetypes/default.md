@@ -1,7 +1,14 @@
 +++
 date = '{{ .Date }}'
-draft = true
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
-description = ''
 disqus = false
+description = ''
+type = ''
+image = ''
+credits = ''
+niveau = ''
+semestre = ''
+annee = ''
+index = ''
+enseignant = ''
 +++

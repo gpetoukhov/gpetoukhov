@@ -180,7 +180,7 @@
 }
     hr {
         display: block;
-        height: calc(var(--line-height)*0.5);
+        height: calc(var(--line-height)*0.75);
         border: 0;
         border-top: 0px solid var(--background-color);
         margin: 0;
@@ -249,7 +249,7 @@
             }
             .portfolio-info .item {
                 font-size: calc(var(--font-size)*0.75);
-                line-height: calc(var(--line-height)*0.75);
+                line-height: calc(var(--line-height)*1);
                 color:var(--font-color);
             }
         /* Portfolio & Blog */
