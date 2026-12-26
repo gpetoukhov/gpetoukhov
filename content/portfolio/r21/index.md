@@ -7,11 +7,12 @@ type = 'portfolio'
 image = 'r21-cover.webp'
 disqus = false
 credits = 'Jade Mazeo, Oscar Woods et Amin Yamani'
+annee = '2021'
 niveau = 'L2'
 semestre = 'S3'
-annee = '2021'
 index = 'R21a'
-enseignant = "Clément Duroselle"
+enseignement = 'Représentation'
+enseignant = 'Clément Duroselle'
 +++
 ***
 ![Grasshopper](gh-png.webp)

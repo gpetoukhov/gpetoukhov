@@ -2,8 +2,7 @@
 {{ define "main" }}
 <div class="post-header">
 	<h1>{{ .Title }}</h1>
-	<!-- Crédits -->
-	<div class="meta">
+	<div class="meta"><!-- Crédits -->
 		{{ if and (isset .Params "credits") .Params.credits}}
             <p>
                 <b>Réalisé avec</b> <!--&#58;-->
@@ -13,43 +12,68 @@
             <hr>
 		{{ end }}
 	</div>
-	<!--Infos en + -->
-	<div class="portfolio-info">
-        <!-- Niveau -->
-        <div class = "item">
-            {{ if and (isset .Params "niveau") .Params.niveau}}
-                <p> <b>Niveau</b> <br />
-                {{ .Params.niveau}}</p>
-            {{ end }}
-        </div>
-        <!-- Semestre -->
-        <div class = "item">
-            {{ if and (isset .Params "semestre") .Params.semestre}}
-                <p> <b>Semestre</b> <br />
-                {{ .Params.semestre}}</p>
-            {{ end }}
-        </div>
-        <!-- Année -->
-        <div class = "item">
-            {{ if and (isset .Params "annee") .Params.annee}}
-                <p> <b>Année</b> <br />
-                {{ .Params.annee}}</p>
-            {{ end }}
-        </div>
-        <!-- Index -->
-        <div class = "item">
-            {{ if and (isset .Params "index") .Params.index}}
-                <p> <b>Index</b> <br />
-                {{ .Params.index}}</p>
-            {{ end }}
-        </div>
-        <!-- Enseignant.e -->
-            <div class = "item">
-                {{ if and (isset .Params "enseignant") .Params.enseignant}}
-                    <p> <b>Encadrement</b> <br />
-                    {{ .Params.enseignant}}</p>
+	<div class="portfolio-info"><!--Infos en + -->
+	    <div class="un"><!-- Première case -->
+            <div class = "item"><!-- Année -->
+                {{ if and (isset .Params "annee") .Params.annee}}
+                    <p>
+                        <b>Année</b>
+                        <br>
+                    {{ .Params.annee}}</p>
                 {{ end }}
             </div>
+            <div class = "item"><!-- Niveau -->
+                {{ if and (isset .Params "niveau") .Params.niveau}}
+                    <p>
+                        <b>Niveau</b>
+                        <br>
+                        {{ .Params.niveau}}
+                    </p>
+                {{ end }}
+            </div>
+            <div class = "item"><!-- Semestre -->
+                {{ if and (isset .Params "semestre") .Params.semestre}}
+                    <p>
+                        <b>Semestre</b>
+                        <br>
+                        {{ .Params.semestre}}
+                    </p>
+                {{ end }}
+            </div>
+		</div>
+		<div class="deux"><!-- Deuxième case -->
+            <div class = "item"><!-- Index -->
+                {{ if and (isset .Params "index") .Params.index}}
+                    <p>
+                        <b>Index</b>
+                        <br>
+                        {{ .Params.index}}
+                    </p>
+            {{ end }}
+            </div>
+		</div>
+		<div class="trois"><!-- Troisième case -->
+            <div class= "item"><!-- Enseignement -->
+                {{ if and (isset .Params "enseignement") .Params.enseignement}}
+                    <p>
+                        <b>Enseignement</b>
+                        <br>
+                        {{ .Params.enseignement }}
+                    </p>
+                {{ end }}
+            </div>
+		</div>
+		<div class="quatre"><!-- Quatrième case -->
+            <div class = "item"><!-- Enseignant.e -->
+                {{ if and (isset .Params "enseignant") .Params.enseignant}}
+                    <p>
+                        <b>Enseignant.e</b>
+                        <br>
+                        {{ .Params.enseignant}}
+                    </p>
+                {{ end }}
+            </div>
+		</div>
 	</div>
 </div>
 {{if and (isset .Params "description") .Params.description}}

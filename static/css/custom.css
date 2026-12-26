@@ -1,4 +1,4 @@
-/* Variables */
+    /* Variables */
     :root {
         --fi: 1.618;
         --font-size: 1em;
@@ -244,8 +244,27 @@
             .portfolio-info {
                 margin: calc(var(--margin)*0.5) 0;
                 display: grid;
-                grid-template-columns: 0.33fr 0.33fr 2.66fr 0.33fr 1.33fr;
+                width: 100%;
+                grid-template-areas:
+                    "un deux trois quatre";
+                grid-template-columns: 1fr 1fr 1fr 1fr;
                 gap: 1em;
+            }
+            .portfolio-info .un {
+                grid-area: un;
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                gap: 1em;
+            }
+            .portfolio-info .deux {
+                grid-area: deux;
+                justify-self: right;
+            }
+            .portfolio-info .trois {
+                grid-area: trois;
+            }
+            .portfolio-info .quatre {
+                grid-area: quatre;
             }
             .portfolio-info .item {
                 font-size: calc(var(--font-size)*0.75);
@@ -321,6 +340,23 @@
             grid-template-columns: 1fr 1fr 1fr;
             gap: 1em;
         }
+        .portfolio-info {
+            display: grid;
+            width: 100%;
+            grid-template-areas:
+            "un un deux ."
+            "trois trois quatre quatre";
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows:1fr 1fr;
+            row-gap: calc(var(--margin)*0.5);
+        }
+        .portfolio-info .deux {
+            justify-self: left;
+        }
+        .portfolio-info .trois {
+            justify-self: left;
+        }
+
         .footer {
             display: block;
         }

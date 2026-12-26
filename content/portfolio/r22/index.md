@@ -6,10 +6,11 @@ description = ''
 type = 'portfolio'
 image = 'r22-cover.webp'
 credits = ''
+annee = '2022'
 niveau = 'L2'
 semestre = 'S4'
-annee = '2022'
 index = 'R22'
+enseignement = 'Représentation'
 enseignant = 'Damien Laurens'
 +++
 ***
