@@ -2,6 +2,7 @@
 {{ with .Content }}{{ . }}{{ end }}
 <div class="post-header">
     <h1>Publications récentes</h1>
+    <hr>
 </div>
 <div class="recent-posts section">
 	<!--<h2 class="section-header">
@@ -13,7 +14,10 @@
 		{{ $paginator := .Paginate (where $pages "Params.hidden" "ne" true) }}
 		{{ range $paginator.Pages }}
 		<div class="post">
-			<div class="meta">{{ dateFormat "2 Jan 2006" .Date }}{{ if .Draft }} <span class="draft-label">BROUILLON</span> {{ end }}</div>
+			<div class="meta">
+			    {{ dateFormat "2 Jan 2006" .Date }}
+				&ndash;&nbsp;<a href="{{ .CurrentSection.RelPermalink }}">{{ .CurrentSection.LinkTitle }}</a>
+			</div>
 			<a class="title" href="{{ .RelPermalink }}">{{ .Title }}</a> &mdash;
 			<span class="description">
 				{{ with .Description }}

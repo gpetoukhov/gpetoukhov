@@ -9,14 +9,12 @@ pluralizelisttitles = 'false'
   [caches.images]
     dir = ':cacheDir/images'
 
-copyright = "© Copyright notice"
-
  # Number of characters to show in summary.
 summaryLength = 20
 
 # Number of posts to show in recent posts list (Optional). Defaults to 10.
 [pagination]
-    pagerSize = 10
+    pagerSize = 5
 
 # Enable syntax highlighting.
 [markup.highlight]
@@ -24,23 +22,13 @@ summaryLength = 20
     guessSyntax = true
     noClasses = true
 
-# Your Disqus shortname.
-[services.disqus]
-    shortname = "your-disqus-shortname"
-
-# Your Google Analytics measurement ID.
-# [services.googleAnalytics]
-#    ID = "G-XXXXXXXXXX"
-
 [params]
     # Blog subtitle which appears below blog title. Supports markdown.
     subtitle = "Architecte D. E."
 
     # Content types which are included in home page recent posts list.
-    mainSections = ["blog"]
+    mainSections = ["blog", "portfolio"]
 
-    # Content types which are excludes Disqus comments.
-    disableDisqusTypes = ["page"]
 
     # If social media links are enabled then enable this to fetch icons from CDN instead of hosted on your site.
     featherIconsCDN = true
