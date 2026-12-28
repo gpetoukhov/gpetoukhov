@@ -15,7 +15,7 @@ enseignement = 'Représentation'
 enseignant = 'Clément Duroselle'
 +++
 ***
-![Grasshopper](gh-png.webp)
+![Grasshopper](gh.png)
 ***
 ![Photo](r21-photo.webp)
 ***
