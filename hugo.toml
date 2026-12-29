@@ -14,7 +14,7 @@ summaryLength = 20
 
 # Number of posts to show in recent posts list (Optional). Defaults to 10.
 [pagination]
-    pagerSize = 5
+    pagerSize = 10
 
 # Enable syntax highlighting.
 [markup.highlight]
