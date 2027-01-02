@@ -83,7 +83,7 @@
 {{ if and (isset .Params "image") .Params.image }}
     {{ $image := .Page.Resources.GetMatch .Params.image }}
     {{ with $image }}
-        {{ $thumb := .Resize "1000x" }}
+        {{ $thumb := .Resize "2000x" }}
         {{ printf `<img src="%s" alt="%s">` $thumb.RelPermalink .Title | safeHTML }}
     {{end}}
 {{ end }}
